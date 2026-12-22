@@ -4,6 +4,7 @@ import ItemDetail from './components/ItemDetail';
 import AddItemForm from './components/AddItemForm';
 
 export default function App() {
+  
   const [items, setItems] = useState([]);
   const [status, setStatus] = useState('loading'); // 'loading' | 'error' | 'ready'
   const [selectedItem, setSelectedItem] = useState(null);
